@@ -1,8 +1,8 @@
 Welcome to the The-Grand-Soil-Project wiki!
 
 Current Goals:
-Finalize Soil Survey
-Create Birds - Eye View
+Plot of Land Display code
+Tutorial
 Create Database to Store User Data
 
 
@@ -13,4 +13,8 @@ Overall Layout of Program
 Login/Sign up Code
 
 Research
+
+Soil Survey Complete
+
+Plot Of Lands Display 
 
