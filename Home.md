@@ -1,10 +1,8 @@
 Welcome to the The-Grand-Soil-Project wiki!
 
 Current Goals:
-Plot of Land Display code
-Tutorial
-Create Database to Store User Data
 
+Project Reflection
 
 Finished:
 
@@ -18,3 +16,9 @@ Soil Survey Complete
 
 Plot Of Lands Display 
 
+Tutorial
+
+Plot of Land Display code
+
+
+Create Database to Store User Data
